@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Directory API - Muhammad Aqil Rayyan</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:ital,wght@0,400;0,600;0,700;1,700;1,800&display=swap" rel="stylesheet">
+     <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <!-- NAVBAR -->> 
+    <header class="nav-container"> 
+       <div class="nav-container">
+           <a class="index.html" class="logo-badge">
+            <span>Muhammad Aqil Rayyan</span>
+           </a>
+           <nav>
+               <ul class="nav-links">
+                <li><a href="index.html#beranda">BERANDA</a></li>
+                <li><a href="index.html#tentang">TENTANG</a></li>
+                <li><a href="index.html#skill">SKILL</a></li>
+                <li><a href="index.html#proyek">PROYEK</a></li>
+                <li><a href="index.html#kontak">kontak</a></li>
+                <li><a href="index.html" class="active">USER API</a></li>
+               </ul>
+           </nav>
+           <a href="index.html" class="them-btn" style="text-decoration: none; text-align: center;">KEMBALI</a>
+       </div>
+   </header>
+
+   <!-- KONTROL UTAMA USER DIRECTORY -->>
+   <main class="page-section">
+       <div class="section-container" style="text-align: center;">
+           <div class="heading-box" style="margin-bottom: 12px;">
+               <h2>USER DIRECTORY</h2>
+           </div>
+           <p style="margin-bottom: 40px; font-size: 0.95rem; color: #f0f0ff">Data diambil langsung dari internet menggunakan Fetch API.</p>
+
+           <!-- Wadah kartu dinamis JavaScript -->
+           <section id="daftar" class="api-grid-container"></section>
+       </div>
+   </main>
+
+   <!-- FOTTER -->
+    <fotter style="background-color: #111; border-top: 3px solid #e60012; padding: 20px; text-align: center; font-size: 0.85rem; margin-top: auto;">
+       <p>&copy;2026 HITLAB Web Development &bull;Muhammmad Aqil Rayyan &bull;Sumber data: JSONPlaceholder</p>
+   </fotter>
+
+   <!-- Hubungkan script khusus API -->
+   <script src="user.js"></script>   
+</body>
+</html>
